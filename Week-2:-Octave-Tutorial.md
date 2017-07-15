@@ -4,6 +4,7 @@ These are similar to python
 ## Logical
 * OR operator = `||`
 * AND operator = `&&`
+* The Bool `True` and `False` are `0` and `1` in octave
 ## Matrices
 * **3 X 2 matrix**: `A = [1 2; 3 4; 5 6;] ` The semicolon switches to a new row
 * **Identity matrix**: `A = eye(3)` generates a 3 X 3 identity matrix
@@ -15,4 +16,9 @@ These are similar to python
 ## Plotting
 * **Histogram**: `hist(w, 30)` plots histogram of a vector `w` with bin size 30
 
-
+# Moving Data Around
+* **Size of a matrix**: `sz = size(A)` returns the size of the matrix in the form a vector containing row and column values
+* `B = size(sz)` - since size is in a vector form.
+* **Number of Rows**: `size(A,1)` returns the number of rows in matrix A
+* **Number of Columns**: `size(A,2)` returns the number of rows in matrix A
+* **Length**: For a vector `V = [1,2,3,4,5]` the length is given by `length(V)`. For a matrix `A = [1 2; 3 4; 5 6;]` the `length(A)` returns size of the longest dimension i.e. `3` for column length,

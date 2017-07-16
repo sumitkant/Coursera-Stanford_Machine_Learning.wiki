@@ -8,7 +8,9 @@ These are similar to python
 
 ## 1.3 Matrices
 * **3 X 2 matrix**: `A = [1 2; 3 4; 5 6;] ` The semicolon switches to a new row
-* **Identity matrix**: `A = eye(3)` generates a 3 X 3 identity matrix
+* **Identity matrix**: 
+  * `A = eye(3)` generates a 3 X 3 identity matrix. 
+  * `A = flipud(eye(3))`creates a 3 X 3 matrix with the other diagonal elements as `1`. This basically flips up the matrix. 
 * **Range**: `V = 1:6` generates a vector with step size 1 starting from 1 and ending at 6
 * **Custom step size range**: `V = 1:0.2:4` generates a vector with step size 0.2 starting from 1 and ending at 4
 * **Random**: `B = rand(2,3)` generates a 2 X 3 matrix with random numbers
@@ -53,10 +55,21 @@ These are similar to python
 * **Maximum**: 
   * `max(v)` returns the maximum value in vector `v`.
   * `[val, ind] = max(v)`: returns max value and index of vector `v`
+  * **Column wise Maximum**: `max(A, [], 1)` returns the maximum value in each column of matrix `A`
+  * **Row wise Maximum**: `max(A, [], 2)` returns the maximum value by comparing each value in matrix `A`
+  * **Maximum element of matrix**: `max(max(A))` returns the maximum value in matrix `A`. Alternatively, you can convert `A` into a vector and find the maximum value i.e. `max(A(:))`.
 * **Comparison**:
   * `A < 3`: Compares each element of matrix `A` by 3 and returns boolean values
-  * `find(a<3)`: Returns the `index` of each element of vector `a` that is less than `3`
+  * `find(a < 3)`: Returns the `index` of each element of vector `a` that is less than `3`
+  * `[r, c] = find(A >= 7)`: Returns the row number and column number in `r` and `c` respectively if it is `>= 7`
+* **Operators** 
+  * `sum(a)`: returns the sum of elements of vector `a`. For a matrix `A` the `sum(A, 1)` gives sum of each column and `sum(A,2)` gives the sum of each row. 
+  * `prod(a)`: Returns the product of each element in vector `a`
+  * `floor(a)`: Rounds down each value of vector `a`
+  * `ceil(a)`: Rounds up each value of vector `a`
+* **Inverse of Matrix**: `pinv(A)` stands for psuedo inverse
  
+
 
 
 

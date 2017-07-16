@@ -69,8 +69,15 @@ These are similar to python
   * `ceil(a)`: Rounds up each value of vector `a`
 * **Inverse of Matrix**: `pinv(A)` stands for psuedo inverse
  
+# 4. Plotting the data
 
-
+* `plot(x,y, 'r')` - basic `x` and `y` plot. `r` stands for the color of the plot.
+* `hold on;` - Plot new figures on top of the old ones.
+* 'xlabel('my xlabel')`, `ylabel('my y label')` and `title('my plot')` are the x label, y label and title respectively.
+* `close` removes the figure
+* **Multiple figures**: `figure(1); plot(x1,y1);` and `figure(2); plot(x2,y2);` opens two figures 1 and 2 respectively.
+* **Subplotting**: `subplot(1,2,1)` divides the figure into 1 x 2 grid and accesses the first element. Now use  `plot(x1,y1)`. For 2nd element use `subplot(1,2,2)` and plot `plot(x2,y2)`.
+* **Changing axis**: `axis(0.5 1 -1 1)` changes the axis ranges with `x axes` ranging from `0.5` to `1` and `y axes` from `-1` to `1`
 
 
 

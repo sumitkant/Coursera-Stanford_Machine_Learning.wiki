@@ -45,4 +45,28 @@ These are similar to python
   * `A .* B`. This takes each element of `A` and multiplies it with corresponding elements of `B`. 
   * The `.` is used to denote element wise operations. So `A .^2` will square up each element of matrix `A`
   * For vector `V = [1; 2; 3]` the formula `1 ./ V` gives element wise inverse. This also works for matrices.
-*  
+  * `v + 1`: Adds `1` to each element of matrix. An alternate way to do is to create a `ones` vector of `length(v)` and add it to `v` i.e. `v + ones(length(v), 1) 
+  * `abs(v)`: Returns element wise absolute values of matrix `v`
+  * `-v` gives negative of v
+  
+* **Transpose**: Transpose of `A` is given by `A'`
+* **Maximum**: 
+  * `max(v)` returns the maximum value in vector `v`.
+  * `[val, ind] = max(v)`: returns max value and index of vector `v`
+* **Comparison**:
+  * `A < 3`: Compares each element of matrix `A` by 3 and returns boolean values
+  * `find(a<3)`: Returns the `index` of each element of vector `a` that is less than `3`
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+

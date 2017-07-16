@@ -88,6 +88,22 @@ These are similar to python
 
 # 5. Control Statements
 
+## 5.1 Loops
+* **For Loop**: To return vector `v` with value `2^i` over each iteration.
+```
+for i=1:10, 
+  v=2^i; 
+end;
+```
+
+* **While Loop**: To return first five values of vector `v` as 100. 
+```
+i =1; 
+while i<=5; 
+v(i) = 100;
+i = i+1; 
+end;
+```
 
 
 

@@ -80,8 +80,13 @@ These are similar to python
 * **Multiple figures**: `figure(1); plot(x1,y1);` and `figure(2); plot(x2,y2);` opens two figures 1 and 2 respectively.
 * **Subplotting**: `subplot(1,2,1)` divides the figure into 1 x 2 grid and accesses the first element. Now use  `plot(x1,y1)`. For 2nd element use `subplot(1,2,2)` and plot `plot(x2,y2)`.
 * **Changing axis**: `axis(0.5 1 -1 1)` changes the axis ranges with `x axes` ranging from `0.5` to `1` and `y axes` from `-1` to `1`
+* `clf` clears the plot on the screen but does not close the window.
 
+## 4.1 Colormaps
+* `imagesc(A)` - plots the matrix a as the color map
+* `imagesc(A), colorbar, colormap gray` - prints gray scale version of color map with a color scale on the right. These are three commands chained.
 
+# 5. Control Statements
 
 
 

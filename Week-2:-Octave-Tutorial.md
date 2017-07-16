@@ -40,3 +40,9 @@ These are similar to python
 * **Concatenating Matrix**: `C = [A B]` concatenates matrices `A` and `B` in that order in the matrix `C`. `C = [A; B]` is used to put matrix on top of each other.
 
 # 3. Computing on Data
+* **Matrix Multiplication**: Two matrix can be multiplied by `A*. 
+* **Element wise multiplication**: 
+  * `A .* B`. This takes each element of `A` and multiplies it with corresponding elements of `B`. 
+  * The `.` is used to denote element wise operations. So `A .^2` will square up each element of matrix `A`
+  * For vector `V = [1; 2; 3]` the formula `1 ./ V` gives element wise inverse. This also works for matrices.
+*  

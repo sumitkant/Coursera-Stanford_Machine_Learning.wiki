@@ -73,7 +73,9 @@ These are similar to python
 
 * `plot(x,y, 'r')` - basic `x` and `y` plot. `r` stands for the color of the plot.
 * `hold on;` - Plot new figures on top of the old ones.
-* `xlabel('my xlabel')` , `ylabel('my y label')` and `title('my plot')` are the x label, y label and title respectively.
+* **X label**: `xlabel('my xlabel')` 
+* **Y label**: `ylabel('my y label')`
+* **Title**: `title('my plot')` 
 * `close` removes the figure
 * **Multiple figures**: `figure(1); plot(x1,y1);` and `figure(2); plot(x2,y2);` opens two figures 1 and 2 respectively.
 * **Subplotting**: `subplot(1,2,1)` divides the figure into 1 x 2 grid and accesses the first element. Now use  `plot(x1,y1)`. For 2nd element use `subplot(1,2,2)` and plot `plot(x2,y2)`.

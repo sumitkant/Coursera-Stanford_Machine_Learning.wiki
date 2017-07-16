@@ -28,10 +28,9 @@ Distribution
 # File Systems
 
 ## File Systems
-* Current Working Directory: `pwd`
-* Change directory: `cd`
-* Loading file: `load <filname.extension>` or `load ('filename.extension')`
-* Variables current workspace: `who` command lists all the variables that the available in Octave working memory. To get a more detailed view `whos` can be used.
-* Deleting vars: `clear <varname>` clears the variable from the Octave working memory 
-* Saving file: `save myfile.txt v` to saves variable `v` into file `myfile.txt`
-* 
+* **Current Working Directory**: `pwd`
+* **Change directory**: `cd`
+* **Loading file**: `load <filname.extension>` or `load ('filename.extension')`
+* **Variables in current workspace**: `who` command lists all the variables that the available in Octave working memory. To get a more detailed view `whos` can be used.
+* **Deleting vars**: `clear <varname>` clears the variable from the Octave working memory 
+* **Saving file**: `save myfile.txt v` saves variable `v` in file `myfile.txt`

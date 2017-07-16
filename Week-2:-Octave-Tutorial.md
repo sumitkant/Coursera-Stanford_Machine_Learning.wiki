@@ -36,9 +36,10 @@ Distribution
 * **Saving file**: `save myfile.ext v` saves variable `v` in file `myfile.ext`. For saving a file in human readable format use `save hello.txt v -ascii` (saves as text file in ASCII)
 
 ## Manipulating Data
-* Fetching data from matrix: `A([1,3], :)`. The `:` refers to every element of A in the columns and `[1,3]` refers to both 1st and 3rd rows of the matrix `A`. Also, `A(2,:)` will return everything in the 2nd row and `A(:,2)` will return everything in the 2nd column
+* **Fetching data from matrix**: `A([1,3], :)`. The `:` refers to every element of A in the columns and `[1,3]` refers to both 1st and 3rd rows of the matrix `A`. Also, `A(2,:)` will return everything in the 2nd row and `A(:,2)` will return everything in the 2nd column
 * **Assigning values**: `A(:,2) = [10; 11; 12;]` assigns the values `10`, `11` & `12` to the 2nd column of A matrix
 * **Appending a column**: `A = [A, [101; 102; 103]]` appends a new column vector the right of matrix A
 * `A(:)` puts all the elements of A in a single vector.
-* **Concatenating Matrix**: `C = [A B]` concatenates matrices `A` and `B` in that order in the matrix `C`.
-* 
+* **Concatenating Matrix**: `C = [A B]` concatenates matrices `A` and `B` in that order in the matrix `C`. `C = [A; B]` is used to put matrix on top of each other.
+
+# Computing on Data

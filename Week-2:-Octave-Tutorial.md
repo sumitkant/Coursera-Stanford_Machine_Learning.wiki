@@ -106,6 +106,22 @@ end;
 ```
 
 
+# 6. Vectorization
+use of vectorization results in simpler implementation and faster processing.
+
+### Unvectorized implementation
+```
+prediction = 0
+for j = 1:n+1,
+   prediction = prediction + theta(j) * x(j)
+end;
+```
+### Vectorized implementation 
+```
+theta' * X`
+```
+where `X` and `theta` are both vectors. The result is simpler implementation and improved efficiency.
+
 
 
 

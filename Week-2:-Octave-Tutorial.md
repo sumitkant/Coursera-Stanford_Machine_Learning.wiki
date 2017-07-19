@@ -118,11 +118,9 @@ end;
 ```
 ### Vectorized implementation 
 ```
-theta' * X`
+prediction = theta' * X`
 ```
 where `X` and `theta` are both vectors. The result is simpler implementation and improved efficiency.
-
-
 
 
 

@@ -169,3 +169,18 @@ legend('y = 1', 'y = 0')
 
 end
 ```
+
+### Feature mapping
+One way to t the data better is to create more features from each data point. We will map the features into all polynomial terms of `x1` and `x2` up to the sixth power.
+```
+function out = mapFeature(X1, X2)
+degree = 6;
+out = ones(size(X1(:,1)));
+for i = 1:degree
+    for j = 0:i
+        out(:, end+1) = (X1.^(i-j)).*(X2.^j);
+    end
+end
+
+end
+```

@@ -52,3 +52,14 @@ grad = (1 / m) * sum( X .* repmat((hypo - y), 1, size(X,2)) );
 
 end
 ```
+
+### Predictions
+```
+function p = predict(theta, X)
+
+m = size(X, 1); % Number of training examples
+p = zeros(m, 1);
+p = sigmoid(X * theta)>=0.5 ;
+
+end
+```

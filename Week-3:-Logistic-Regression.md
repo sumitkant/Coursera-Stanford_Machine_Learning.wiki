@@ -23,6 +23,8 @@ where **g(z) = 1 / (1 + e<sup>−z</sup>)**
 
 The following image shows us what the sigmoid function looks like:
 
+![Sigmoid function](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/1WFqZHntEead-BJkoDOYOw_2413fbec8ff9fa1f19aaf78265b8a33b_Logistic_function.png?expiry=1500940800000&hmac=pDU7ecb9zn9HEZSOOS91-NjqP_K6yv9L5hC2upIauSo)
+
 The function **g(z)**, shown here, maps any real number to the `(0, 1)` interval, making it useful for transforming an arbitrary-valued function into a function better suited for classification.
 
 **h<sub>θ</sub>(x)** will give us the probability that our output is `1`. For example, **h<sub>θ</sub>(x) = 0.7** gives us a probability of 70% that our output is `1`. Our probability that our prediction is `0` is just the complement of our probability that it is `1` (e.g. if probability that it is `1` is 70%, then the probability that it is `0` is 30%).

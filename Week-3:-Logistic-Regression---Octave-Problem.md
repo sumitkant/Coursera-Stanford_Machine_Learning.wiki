@@ -23,6 +23,7 @@ plot(X(negative,  1),X(negative,  2),'ko', 'MarkerFaceColor', 'y', 'MarkerSize',
 
 xlabel('Exam 1 score')
 ylabel('Exam 2 score')
+legend('Admitted', 'Not admitted')
 
 end
 ```

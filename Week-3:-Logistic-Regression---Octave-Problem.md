@@ -35,3 +35,20 @@ g = zeros(size(z));
 g = 1 ./ (1 + exp(-1 * z))
 end
 ```
+
+### Cost function and gradient
+```
+function [J, grad] = costFunction(theta, X, y)
+m = length(y); % number of training examples
+J = 0; % cost function
+grad = zeros(size(theta)); % gradient
+
+hypo = sigmoid(X * theta);
+first = -y' * log(hypo);
+second = (1-y)' * log(1 - hypo);
+J = (1 / m) * sum(first - second); 
+
+grad = (1 / m) * sum( X .* repmat((hypo - y), 1, size(X,2)) );
+
+end
+```

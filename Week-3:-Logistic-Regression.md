@@ -19,7 +19,7 @@ Our new form uses the "`Sigmoid Function`," also called the "`Logistic Function`
 
 **z = θ<sup>T</sup>x**
 
-where **g(z) = 1 / 1 + e<sup>−z</sup>**
+where **g(z) = 1 / (1 + e<sup>−z</sup>)**
 
 The following image shows us what the sigmoid function looks like:
 

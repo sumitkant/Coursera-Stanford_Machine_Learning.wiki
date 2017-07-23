@@ -15,11 +15,11 @@ We could approach the classification problem ignoring the fact that `y` is discr
 
 Our new form uses the "`Sigmoid Function`," also called the "`Logistic Function`":
 
-**h<sub>θ</sub>(x)=g(θTx)**
+**h<sub>θ</sub>(x) = g(θTx)**
 
-**z=θ<sup>T</sup>x**
+**z = θ<sup>T</sup>x**
 
-where **g(z)=1 / 1+e<sup>−z</sup>**
+where **g(z) = 1 / 1 + e<sup>−z</sup>**
 
 The following image shows us what the sigmoid function looks like:
 
@@ -27,6 +27,6 @@ The function **g(z)**, shown here, maps any real number to the `(0, 1)` interval
 
 **h<sub>θ</sub>(x)** will give us the probability that our output is `1`. For example, **h<sub>θ</sub>(x) = 0.7** gives us a probability of 70% that our output is `1`. Our probability that our prediction is `0` is just the complement of our probability that it is `1` (e.g. if probability that it is `1` is 70%, then the probability that it is `0` is 30%).
 
-**h<sub>θ</sub>(x)= P(y=1|x;θ)= 1 − P(y=0|x;θ)**
+**h<sub>θ</sub>(x) = P(y=1|x;θ) = 1 − P(y=0|x;θ)**
 
 **P(y=0|x;θ) + P(y=1|x;θ) = 1**

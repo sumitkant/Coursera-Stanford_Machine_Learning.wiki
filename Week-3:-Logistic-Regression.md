@@ -32,3 +32,8 @@ The function **g(z)**, shown here, maps any real number to the `(0, 1)` interval
 **h<sub>θ</sub>(x) = P(y=1|x;θ) = 1 − P(y=0|x;θ)**
 
 **P(y=0|x;θ) + P(y=1|x;θ) = 1**
+
+## Decision Boundary
+![My hardcopy notes]()
+
+# Logistic Regression Model

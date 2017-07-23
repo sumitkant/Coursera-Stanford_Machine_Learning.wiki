@@ -11,6 +11,8 @@ X = data(:, [1, 2]); y = data(:, 3);
 ```
 ### Plotting Data
 ```
+function plotData(X, y)
+
 % Create New Figure
 figure;
 positive = find(y == 1) % Finding index of positives
@@ -21,5 +23,14 @@ plot(X(negative,  1),X(negative,  2),'ko', 'MarkerFaceColor', 'y', 'MarkerSize',
 
 xlabel('Exam 1 score')
 ylabel('Exam 2 score')
+
+end
+```
+
+### Computing Sigmoid Function
+```
+function g = sigmoid(z)
+g = zeros(size(z));
+g = 1 ./ (1 + exp(-1 * z))
 end
 ```
